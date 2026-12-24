@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="RAG AI document intelligence">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101e29"/><stop offset="1" stop-color="#193f42"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#84e2c4"/><stop offset="1" stop-color="#68adff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b8f4e4" stroke-opacity=".07"/></pattern>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#grid)"/>
+  <path d="M64 70h55" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="64" y="112" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#9ce5d1">DOCUMENT INTELLIGENCE</text>
+  <text x="60" y="197" font-family="Arial,sans-serif" font-size="84" font-weight="700" fill="#f4faf8">RAG AI</text>
+  <text x="65" y="240" font-family="Arial,sans-serif" font-size="24" fill="#c5d9d6">Ask documents. Trace answers. Explore visually.</text>
+  <g fill="none" stroke="#82d8c2" stroke-width="2" opacity=".65">
+    <path d="M815 164h86l47-67h99M901 164l47 68h99M948 97v135"/>
+    <circle cx="948" cy="97" r="7" fill="#82d8c2"/><circle cx="948" cy="232" r="7" fill="#82d8c2"/>
+    <circle cx="1047" cy="97" r="7" fill="#82d8c2"/><circle cx="1047" cy="232" r="7" fill="#82d8c2"/>
+  </g>
+  <g transform="translate(737 93)">
+    <rect width="112" height="142" rx="16" fill="#244a4d" stroke="#85dec7" stroke-width="2"/>
+    <path d="M25 38h62M25 57h62M25 76h43M25 95h53" stroke="#a8e9d8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

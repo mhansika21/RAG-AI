@@ -1,0 +1,41 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local application data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+faiss_index/*
+!faiss_index/.gitkeep
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Editor and generated files
+.claude/
+.codex/
+.paper_render/
+CLAUDE.md
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
