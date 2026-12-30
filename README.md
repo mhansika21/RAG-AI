@@ -203,3 +203,8 @@ and FAISS index if you want to reuse old documents.
 Answers and diagrams depend on the extracted text and model output. Tables,
 scanned equations, and exact section matches may require manual review.
 Deep search and diagram generation make additional model calls.
+## 🎥 Project Demo
+
+
+https://github.com/user-attachments/assets/8f728564-8789-4b4c-a769-cf0b82ae967e
+
